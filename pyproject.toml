@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "windowsctxmenu"
+version = "1.0.0"
+description = "Add, remove and block Windows right-click context menu entries from Python."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "windowsctxmenu authors" }]
+keywords = ["windows", "registry", "context-menu", "shell", "winreg"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+switchmenu = "windowsctxmenu.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/offerrall/windowsctxmenu"
+Repository = "https://github.com/offerrall/windowsctxmenu"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/windowsctxmenu"]
